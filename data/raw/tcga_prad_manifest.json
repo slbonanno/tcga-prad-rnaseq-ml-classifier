@@ -1,0 +1,1402 @@
+[
+  {
+    "file_id": "abb04117-9caf-4882-a8fc-80450bdc9446",
+    "file_name": "3904bb4b-ef66-45fc-8030-c7e3a4daf22b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "b89f1277-20c3-4b13-ac53-25681cee30a1"
+  },
+  {
+    "file_id": "447ee125-2322-47df-b160-c3ab45be023e",
+    "file_name": "9981297a-947f-44b0-bbb7-e16b7045c608.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "aac7c719-6e58-4ed2-b10a-8a179cd1c321"
+  },
+  {
+    "file_id": "bd41e0c4-f2f5-4702-b05e-f56387a643ea",
+    "file_name": "94e25da6-afbe-45c8-a297-e73f023d242b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fd2a6d0d-e322-4345-8e8b-851c8ddabc29"
+  },
+  {
+    "file_id": "51c49fce-1043-489b-ba16-ad585a1548dd",
+    "file_name": "bba48218-5554-4ffd-9b85-f7d1c761aabb.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "809db1be-a2e1-4a8c-ab70-bbc24e04f2c9"
+  },
+  {
+    "file_id": "9228d862-6474-4447-b8d6-fd9b0a4ceb44",
+    "file_name": "2beea237-6d1c-4495-a3ef-83f7e10564be.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f1a304dd-9dc4-4e5f-bcdd-2e30b938d16b"
+  },
+  {
+    "file_id": "f6cef06d-d2cc-4fbf-8e04-15c6429eca86",
+    "file_name": "d2be5ecf-c2fc-4a75-8fd9-e4444becb4ee.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8b099679-a890-4f99-868b-dabdeffe2ca2"
+  },
+  {
+    "file_id": "21e42b51-03fd-4ca7-bd14-7fa4a90d15a1",
+    "file_name": "927948e6-ee98-4efc-a1b9-8c066a576bd3.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1cf34b7a-dda5-428a-8a8f-370002c9cb42"
+  },
+  {
+    "file_id": "7269ef3c-5780-4c16-a665-5a6230d664d2",
+    "file_name": "82df1c63-65a3-4a28-9847-48333dc9d8d7.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "09811653-612c-475a-ba11-2766c46526c3"
+  },
+  {
+    "file_id": "4fc59a1f-fe0f-4450-be83-1affc097d80b",
+    "file_name": "12505e9e-7b8b-4128-aecc-76b9475244bb.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a78974da-8e9d-4288-b4b1-593643802da0"
+  },
+  {
+    "file_id": "95a72aff-106e-4eb3-a897-1629a4b55c55",
+    "file_name": "9510b5cd-6ad3-4d41-96ae-4209a2b23de8.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8dea95e9-6da5-4b41-a9f4-9630e58433b0"
+  },
+  {
+    "file_id": "8dcab63c-9b76-4041-98d6-7b8a28052e37",
+    "file_name": "2b850705-12b6-4863-93b5-c08d5a20168a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5b6addc2-7363-482b-b31a-c00be35fb522"
+  },
+  {
+    "file_id": "a6749535-84fb-48fe-9e3a-ab8f34b5f1b7",
+    "file_name": "e6e04d6e-c9bd-4a2c-aa97-a6f96e80f7c5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5fc6648d-7cbf-4989-b4f7-cece6041e848"
+  },
+  {
+    "file_id": "37fda842-c00d-4737-a56d-33ff47b21190",
+    "file_name": "c1c5e2e8-cbab-42f4-849c-ce3c0a66a39f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "245313d6-8369-4317-975b-ea10dee15a57"
+  },
+  {
+    "file_id": "55b83650-9704-4393-88f9-e3ab8bbb56ad",
+    "file_name": "e35f81c3-1ddc-425b-a9b0-7ccc4a54501b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "68acc6d3-1a10-443b-8824-a07868b66051"
+  },
+  {
+    "file_id": "ad30d409-9b81-469f-8447-99a50dfcd1de",
+    "file_name": "2216e9dc-c605-411c-9faa-dfe327bfd930.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "cb07e9f3-d472-49cc-a68f-62fc251255f0"
+  },
+  {
+    "file_id": "05555a43-e14b-493c-919f-085d28597798",
+    "file_name": "d89e0892-85e8-411b-82a6-615a91aa840c.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0c935ca6-80c6-45bb-b940-66cd6d5541ea"
+  },
+  {
+    "file_id": "b1e5ac31-428f-43aa-bb4e-feafd39a317c",
+    "file_name": "07aa3728-fdc1-40e5-bd97-b9eb055e47e2.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "9e300026-efad-4737-bafd-f56b3ffb1ddd"
+  },
+  {
+    "file_id": "48f059f3-2347-49a5-85f8-cbcebb837229",
+    "file_name": "9394dfcc-2fa9-4797-84cf-e837efe7dbdf.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2529b5a6-d6b5-434a-98a2-7de145cd8130"
+  },
+  {
+    "file_id": "1f12acd4-1569-431c-b7b2-448638086ca4",
+    "file_name": "1a4bad69-1437-42c2-996e-8afa606cb40b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "72acc83f-4e94-4fe6-a305-ce1f17a5ad69"
+  },
+  {
+    "file_id": "b2077c1f-682a-4557-bc61-1bdbc482f3e3",
+    "file_name": "288d2dc8-9fb3-4164-8e6a-cee107d11404.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "4ebbfe40-7210-4153-84a4-aff93a8bd6b8"
+  },
+  {
+    "file_id": "94dcdebb-1fd9-4791-a951-a7d01b62d996",
+    "file_name": "0e7ed98c-47a6-4c1e-9376-98f594f6dd71.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c633dfed-cf30-4d80-8b2e-35dbb2be0379"
+  },
+  {
+    "file_id": "f5930cdc-dff6-4a0c-a9b4-c92159863efb",
+    "file_name": "e25f52c4-7269-481c-8362-ff0d8547ffcb.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "7d803163-b8e7-4a19-884e-510c6f8636e1"
+  },
+  {
+    "file_id": "3c068b3c-6de7-4be1-9fcf-3aaebf260652",
+    "file_name": "0b9f0386-8654-4cfc-85af-da5eb0dbbcd0.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "7010381b-6ea8-4243-ac1e-e1b39e01b510"
+  },
+  {
+    "file_id": "0a7fb2b5-24c0-4eab-bedc-ba84d3c8395e",
+    "file_name": "3063073a-b4df-4017-b15a-bad1c22d3a41.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6dfbf20a-df74-4fce-9a6d-cf00245c13e4"
+  },
+  {
+    "file_id": "86ddb3b5-ecc1-41a0-9719-4a6ffef6624d",
+    "file_name": "0879b7ae-a997-4b0e-aacd-a56a02fe41d2.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "942fe089-45c8-4359-989a-7e0c9d83652e"
+  },
+  {
+    "file_id": "338e3c31-5b32-4a5b-9bd1-02c1dc6d8657",
+    "file_name": "e3ce7ed2-4e1c-4e13-bd56-372aa09132ec.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2d1caf74-27a3-448e-879d-070fa72bd202"
+  },
+  {
+    "file_id": "d341b396-dcbc-4d64-8776-8c5114f18657",
+    "file_name": "6dfcb1d6-1bc0-45bb-b330-63cefce9fdb1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "72066855-9a36-4813-a2bc-59b7c158b37d"
+  },
+  {
+    "file_id": "1e585cda-d2b3-4f0e-bb52-e3ae5952b838",
+    "file_name": "1c37eeeb-2667-4def-840d-74d7b143d413.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f4c299a0-5e87-41db-a617-5c651235b9da"
+  },
+  {
+    "file_id": "380b15d3-3e0a-4e1c-b3cc-dbb5e999cc8a",
+    "file_name": "aece5c5a-2cca-445a-82ed-90a01e343211.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "feb2384f-dc2e-4d80-b2b9-a284d00bd2b5"
+  },
+  {
+    "file_id": "08146401-044e-4e12-b952-235e35d0bb32",
+    "file_name": "fe1d216d-3ee4-410b-8ae6-8ce524ef4183.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "bae0d344-a13e-4cf8-b200-82eeccd3837c"
+  },
+  {
+    "file_id": "27d17d08-c0fe-4f14-bba2-d9db3551c7c9",
+    "file_name": "c3040097-9298-4847-8ba5-03a1c94769d5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a482eefb-6b07-4d7b-9f43-a9de7b00720f"
+  },
+  {
+    "file_id": "bd12658b-f921-4492-bf17-f2d277c51374",
+    "file_name": "ad47466a-021d-4c58-85cb-00545bd9b9c8.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "eb874dc9-5d02-434f-8dbd-866c5ccae1f7"
+  },
+  {
+    "file_id": "579bcb4d-5afe-434b-8f5f-607e02e62ed9",
+    "file_name": "c430a1ad-97af-4ecc-b32b-bc71d720b85f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "aacb4109-413c-4b35-9387-ae999853fcdb"
+  },
+  {
+    "file_id": "9f363df3-1b40-4bfb-96e9-1d5f22123fb5",
+    "file_name": "d8c3a19b-5633-496f-9d29-da388b060040.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "75bb01f8-ec88-470a-a191-3ecf27c89a87"
+  },
+  {
+    "file_id": "3046b96b-43d4-441d-acdb-f7e951d43674",
+    "file_name": "67902c46-e16a-427f-9d54-65fa6fccef44.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "d6776ad8-b07a-4734-8d6c-6ab3eaa2d768"
+  },
+  {
+    "file_id": "65e9e688-cc41-4500-a55d-33cf5840ccb8",
+    "file_name": "3e1c7650-c9e6-413a-b32c-432346aea5c6.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "59f9b819-6bb4-465b-816e-59a82640e505"
+  },
+  {
+    "file_id": "41c196cb-17da-440b-b868-027b5af10f58",
+    "file_name": "2077c5b3-4b51-4cca-ab73-45a86e41275d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0b3448fb-8e32-40d2-a592-2c970e3a765f"
+  },
+  {
+    "file_id": "8780e08f-6094-471e-8150-450e9615c425",
+    "file_name": "70edd3d9-af40-496f-9cde-1103ec5a479b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0f39fcbd-c5fb-4de1-a501-2bd1c5abee4d"
+  },
+  {
+    "file_id": "2ef10886-a213-446e-afef-12e9b5cbc3be",
+    "file_name": "b720819c-f6ff-48ad-8e19-1456669bd326.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "38cc491b-019d-4121-b255-08caac0a0da3"
+  },
+  {
+    "file_id": "9a82db7d-2c69-404e-a321-906f3fbc7047",
+    "file_name": "7b97885a-f365-4f11-8f35-9bf17a7344b5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "28065a70-92d6-49c9-91c2-e7fbba7f83d1"
+  },
+  {
+    "file_id": "8a0dfbb0-7269-4f9b-bccd-47aeef6a37c2",
+    "file_name": "e3bba1da-3e56-4380-955e-a3f563170acd.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "50eca068-656c-4c41-abfe-32b386dce011"
+  },
+  {
+    "file_id": "82120f36-f6af-4fa3-a8f8-3f8b392ef78e",
+    "file_name": "52052569-db8b-49e2-bfcf-064c61704ca3.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "74ad4d2b-80e7-47ce-90c6-078edc4d14e0"
+  },
+  {
+    "file_id": "08aeaf89-9824-4064-8689-edc267d6d09b",
+    "file_name": "7e6e77ec-acdb-4498-b556-486ff71efa63.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2fc2233e-a189-409a-9cd8-4a133d8d4a75"
+  },
+  {
+    "file_id": "a8eb15ad-97a1-4a24-9442-cb0f00511da4",
+    "file_name": "178684cd-3853-428f-9dc7-f14c04bec277.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c0d56764-d687-476f-8343-4faab0ec4d8b"
+  },
+  {
+    "file_id": "352aae7f-f08f-42e4-b49c-86529fbe622a",
+    "file_name": "9c77256c-e9e7-49fd-992d-bf1df85d2a63.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "45b7ff27-ba9e-4f4f-bea9-b85abf8db542"
+  },
+  {
+    "file_id": "5cb083a8-6c2c-447e-8842-57823c5d5529",
+    "file_name": "15b903cc-587c-4e85-96d7-c699e525601d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "d297c7c2-4796-430e-85eb-abff44d95c61"
+  },
+  {
+    "file_id": "9bf86a4d-8990-408f-b723-a51571f3ec3a",
+    "file_name": "5316c66f-3cc5-4273-bc01-7825ac5bcb87.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f15f903a-6236-499e-abd5-1d4fe832c264"
+  },
+  {
+    "file_id": "f38de646-b8dc-42f4-bc45-8d1e1f3bd8c0",
+    "file_name": "c975102b-fef9-4971-863d-3039163f2200.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0c08a456-64a7-4ae2-8884-4c7c989971d4"
+  },
+  {
+    "file_id": "826760c9-32a8-42a9-9acf-3e9892ff40e8",
+    "file_name": "cde07d1c-3510-4bcf-bd6f-8905077d43f9.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8b6539f7-3c18-44d3-ad7d-0fea367cb4a2"
+  },
+  {
+    "file_id": "771b3038-9f72-4876-b2c5-0c7f997ddef9",
+    "file_name": "e05c3af4-4498-40f9-a9e1-4b1a2d294c4a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "29d308b4-f12b-40eb-b03c-0ce0f3ad683b"
+  },
+  {
+    "file_id": "49b02ef4-9abe-4926-8b5a-c8ab09653aa8",
+    "file_name": "ff571cd5-34cd-4722-bc55-7ac5e3b4d97b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fa59b2b0-fb72-42d1-8853-f9289cbb87ed"
+  },
+  {
+    "file_id": "e0e3f5f9-7b6e-4a07-aa93-b074c4d01949",
+    "file_name": "21d84ad5-bb58-4bb0-a959-827fc48322bb.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2106a84b-0be5-4bbd-8360-29ef57794544"
+  },
+  {
+    "file_id": "696de53b-a924-4fd7-b9f2-7dfa2aab0fd9",
+    "file_name": "90e537bb-01c6-4600-91cd-5b55770e5308.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0c24fe9e-5ac2-4237-a4ea-9c113486b8c5"
+  },
+  {
+    "file_id": "074cb88b-0948-433f-b2ad-bd9387b1038b",
+    "file_name": "14eb0098-a9cc-4530-a107-f4c5e0240dac.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "b6270244-860c-4993-93e4-2e62b79f448e"
+  },
+  {
+    "file_id": "17b9171a-bd88-4000-8ed7-feccae4fb26a",
+    "file_name": "3312f92e-ca79-42b3-8430-918d5f5ae528.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "23585a28-b6cf-4434-9df5-675633bb65c2"
+  },
+  {
+    "file_id": "3a00605d-16cc-4bbe-b0e7-645b9db7e9ca",
+    "file_name": "77599d7a-d21b-40c9-94cf-7000b521db1a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "b915ff2f-cfbd-4cd3-ad5e-e8d31a41827c"
+  },
+  {
+    "file_id": "51155a1f-fd67-46a1-a51f-e89fe4d874c4",
+    "file_name": "906cf4d0-5a50-429b-b59f-1f5bddb46383.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "d016dbfc-39c7-48e5-8a73-ab777c2b4aeb"
+  },
+  {
+    "file_id": "9f116f99-c2f6-4c02-a28e-9871d693fe55",
+    "file_name": "23c50b39-0b88-4ad3-800b-8d388edb76b6.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "03e5034c-ec77-4ef1-8a30-cf6ed5b98b29"
+  },
+  {
+    "file_id": "a1c5a889-097e-4a8b-a381-b0ef3c785bc6",
+    "file_name": "4f973a84-c69b-493b-964d-96a985e433af.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "97c0a86a-ae13-4dd5-8845-9ea21053bb68"
+  },
+  {
+    "file_id": "6ae1d829-cafe-4d59-af57-177aed0c76c9",
+    "file_name": "2e4e7e0c-b732-414d-90bc-347cc76a372d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "639a524e-96bd-45c3-bf31-6d2dffaa4c34"
+  },
+  {
+    "file_id": "27cc693d-f001-4842-b6bf-9d18b81b58dd",
+    "file_name": "09a8a39a-ab72-4061-9a38-0034a79a8074.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "4a7aa2f1-eb72-4082-a3c8-dea5048bad35"
+  },
+  {
+    "file_id": "8d5aaeda-f65b-44a7-93fc-95d40674c3ac",
+    "file_name": "5797c375-483d-4354-aec4-69acc6a5fcb3.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "92a135f6-80db-40e9-8bce-28b2957aab42"
+  },
+  {
+    "file_id": "197bedd1-cca1-4ee0-aaf5-60b6d303ca12",
+    "file_name": "ecd99efd-10c0-44f4-a8ca-6356429ba4b5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "290adbc2-0286-4291-987e-d4de50e72a27"
+  },
+  {
+    "file_id": "c5172def-1e9d-4fb2-8872-fe6179d8c34f",
+    "file_name": "8782b60d-e0fb-4185-b3f2-4525bc4335ad.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a8aeebd0-7fe8-4c2c-a2ae-9a962c7b4a4b"
+  },
+  {
+    "file_id": "a4980c9c-6c37-46da-8db3-c60a1c29081f",
+    "file_name": "fc034f39-40c6-4e1c-bd2a-f4d6a97d2ed7.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "02062eaa-6fda-4a59-9b5c-309c3a1d5b84"
+  },
+  {
+    "file_id": "42904234-ba46-4cd1-ad10-5caeeac95f55",
+    "file_name": "5405da4d-a314-4942-ace8-695b248f1e26.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1f5abed9-e4f4-48fa-8a1f-6e6e1d883060"
+  },
+  {
+    "file_id": "3dd6ff8a-0a2f-45e4-9790-ab0cc711e856",
+    "file_name": "b0d86c72-de96-492a-8303-e536e925b94e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1f516172-7afb-433e-9167-88f93cfa08de"
+  },
+  {
+    "file_id": "247b4d5e-3a3e-4f0f-ba07-8777a746d15d",
+    "file_name": "aa82d519-4866-417c-a8aa-19c3732b5d09.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0c8d921d-1f92-4a93-b126-aaf1e16404a8"
+  },
+  {
+    "file_id": "57cbed7b-24d1-4704-b613-7539260edcfe",
+    "file_name": "449f289b-d345-4b65-bfe1-ed0aaae0c083.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "377c8a88-645d-46fd-9437-848022574e54"
+  },
+  {
+    "file_id": "debe3ce9-e624-4b74-a06f-b4e0663a970c",
+    "file_name": "d1a95416-db18-4289-9562-9b9e304bf4c8.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6878738c-ec03-436b-9d68-da405b011474"
+  },
+  {
+    "file_id": "42af3c76-7e16-486b-b6ef-be875f61d652",
+    "file_name": "d20ff0dc-fa83-478a-99f3-30a4d076c5c9.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "36b84aeb-4fca-4bb3-838d-b75acedbddf6"
+  },
+  {
+    "file_id": "19f4b8b7-e241-45cd-88c3-ab787e901d3f",
+    "file_name": "a905924a-3a0e-4481-98ac-3ca198021472.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "cb713049-5468-495e-9c6d-21ebf12b1a67"
+  },
+  {
+    "file_id": "37e9dceb-2adf-4650-a112-5126fb55b7e8",
+    "file_name": "bc6d457e-be9e-4855-8fbf-aed0b955d904.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8df0ff8e-27ad-4372-ba37-e367b51c1c00"
+  },
+  {
+    "file_id": "2e52df6b-2e33-4de4-8ae1-dca835193ce2",
+    "file_name": "561b77d2-5158-44de-9711-8d6364bf67cf.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5cc6493b-64c0-495e-995f-52253935d582"
+  },
+  {
+    "file_id": "d7ac10be-13c0-4f14-adc2-f754a924195b",
+    "file_name": "71468bc8-084e-4567-817d-3bbcebe7440e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "839ad8f1-643b-406d-8c36-b081fe41228c"
+  },
+  {
+    "file_id": "42a3355a-6675-40ab-aa14-574ca369febd",
+    "file_name": "6a2f4493-11e8-4bef-9408-9c0dd74e2849.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a5b7d7ab-862c-4123-abe5-b31863c5837d"
+  },
+  {
+    "file_id": "10e760a6-6410-4f2f-acdd-1cff022dfda9",
+    "file_name": "cbab180a-e19b-44d2-8c37-c221c3fb5775.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fa94a9f8-4887-4a73-9648-7c5153136e59"
+  },
+  {
+    "file_id": "2ccb8c47-06f9-45fa-be90-7809f23b1bad",
+    "file_name": "07ea0d0e-51d0-4704-ac0b-c37f72cd1a96.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "28665b20-130b-468c-8001-bf46008d9c56"
+  },
+  {
+    "file_id": "edb72042-d072-4178-9d89-d24d2eca7006",
+    "file_name": "060957c4-19f6-4a12-8f45-67746f317398.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f1ff994c-4df0-4b3f-8735-5ba961c258d1"
+  },
+  {
+    "file_id": "366ff864-03b5-465a-bd69-0801003a71ad",
+    "file_name": "d8876b31-bed4-46b7-a56a-f7d493a450d2.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6cb965ea-0bb6-4dfe-ab1f-06381231265e"
+  },
+  {
+    "file_id": "a8657d29-2c99-49ea-873d-e99d63531a5b",
+    "file_name": "825add48-38e4-4b30-be19-e383353117c3.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5bcfdfaa-1497-431d-aa30-57b4ca7260e3"
+  },
+  {
+    "file_id": "bb683708-6048-4c18-afd0-3cb48caaa2cc",
+    "file_name": "0ed0d0c4-7fdd-45b3-808d-0f9626cccde6.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "73a97b2b-3cb6-47aa-adbe-eaa0804512ea"
+  },
+  {
+    "file_id": "41da6e9f-8bef-4230-ae9d-c40b7b99efc4",
+    "file_name": "35399b63-fa0b-43b7-a7af-f1aca1890909.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0453c47f-46f3-4d4a-b913-fec3c9dbb0d9"
+  },
+  {
+    "file_id": "52a4e982-a598-4c70-94fb-00bc54d4476b",
+    "file_name": "db2c86c4-81cb-42ee-a355-6f42d426a6e1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f1ed6331-e448-44e6-a797-5c86f0deb064"
+  },
+  {
+    "file_id": "5eb49d4b-850c-4251-a738-098de7951b0d",
+    "file_name": "54fb6f30-aa03-4374-9565-ccaa10c2d55a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "65bc272b-8d54-4cdc-9cc5-bad75beef8a3"
+  },
+  {
+    "file_id": "10957836-8d8c-4cfb-965d-67e27514bf87",
+    "file_name": "e37bcbb5-f659-46ca-94f2-092b8bf41c69.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "bc5ca9c4-d56b-412f-b441-ce281ecac6d7"
+  },
+  {
+    "file_id": "7894930f-690e-435a-8f71-f7c4caee6788",
+    "file_name": "d1eebf42-a924-4359-8728-17ec5d61ab4e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fd31acfb-e968-42f0-ba74-723fdf24c7a1"
+  },
+  {
+    "file_id": "97872ad2-23cc-4052-9583-7debb1ef7d8d",
+    "file_name": "d5981674-40de-45fc-ae8e-8034a584f3b1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "bdafdefb-48a3-4ba0-a6f9-ccdcda98e7db"
+  },
+  {
+    "file_id": "39d4bd2a-57f2-4c81-b016-836820d9c6dd",
+    "file_name": "24461e79-2ca6-43e7-b860-ab7879c81e4f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6eae3db2-615a-49a4-8890-6cca04450fea"
+  },
+  {
+    "file_id": "8e637ed9-4774-4fa1-a8c2-c6f0a53ec365",
+    "file_name": "76f77515-6db8-456d-b189-eb1cf918662e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5c1fb881-eb1b-41f0-8637-9f529f242ac2"
+  },
+  {
+    "file_id": "4b05d43c-d4a7-4045-b9b8-b1d8f521ac94",
+    "file_name": "4e5bcc57-c204-40d3-840d-907193298d62.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1ea20851-2a0b-4f1e-b942-3017cd0b8e5f"
+  },
+  {
+    "file_id": "818519ed-b190-43b8-a065-600bf80ce572",
+    "file_name": "1cd0c754-f146-4f52-89b4-7e60ebeea281.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "65a8a0e2-a24d-4d27-869e-1457b1b7a050"
+  },
+  {
+    "file_id": "555bb124-e49a-48d0-9b69-ad5049512e93",
+    "file_name": "ef3f9261-a34c-446b-9a6e-6d596c4cd886.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2c28f205-ad8c-43cb-8c12-130117b278a0"
+  },
+  {
+    "file_id": "ed4c9041-8ff3-40bf-8da9-d21bfba24442",
+    "file_name": "ad69fc9a-e66d-4939-aa08-6544d10163ef.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "111e9e77-fde9-4798-a8e8-e27e17101696"
+  },
+  {
+    "file_id": "677534b8-e9e9-421c-94d3-f50571c355f4",
+    "file_name": "eed6ab73-90a3-4b63-9d82-8ae99f60c92d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6c374708-531b-4aef-9e28-18a80c45e945"
+  },
+  {
+    "file_id": "85030f8f-d674-4732-b272-9a05f4a7b0ec",
+    "file_name": "bdb22c1b-1bcd-4a49-bea2-3ac4b21b8303.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2880f9b7-106c-4028-a7fc-a870e5701929"
+  },
+  {
+    "file_id": "760c15df-2435-4ef0-a0e0-d9725c59b4f6",
+    "file_name": "aad6f07f-9f3b-4a6f-a82b-4e3e3cf1d941.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a5522caf-4f25-4e3a-8069-70782a7d362f"
+  },
+  {
+    "file_id": "9518753b-192f-463a-9aeb-8ae0586f83f9",
+    "file_name": "5091b111-d2dd-4072-bbb4-e774860d33cc.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "341c9635-bb38-4576-b171-e4d8a722b6eb"
+  },
+  {
+    "file_id": "f8e656f7-ae37-46d9-a563-c91d441f4e06",
+    "file_name": "7e5352c9-edfb-45d1-8c33-82bf5b74c04a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "643ded84-f369-41e7-b930-33af16845560"
+  },
+  {
+    "file_id": "f3910669-3741-4120-8245-56d7353550a2",
+    "file_name": "5b92e9a9-44ab-4806-8c91-aff1ca6a5aa1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0452b36f-51ed-45ee-a4ba-30918a2de6a3"
+  },
+  {
+    "file_id": "8ed07a5c-386e-45c0-a927-535d34a6ac4f",
+    "file_name": "6abbf6f9-095a-464b-a239-f69138aaf88f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a4b8241f-4789-41af-b949-3df241894ebd"
+  },
+  {
+    "file_id": "05df8980-5345-45e9-9651-e4bdfe1270f0",
+    "file_name": "04c477e3-f021-49ac-97d9-4b97674bd84f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fae90718-38d7-4c1b-ac44-dc5229536dad"
+  },
+  {
+    "file_id": "012f91be-31a2-4e38-9922-2ee6f9b3328c",
+    "file_name": "e9fb05cb-360b-402f-81af-c45725ab4b06.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "db2ad31c-bf09-47d6-846f-abe7f32b8b85"
+  },
+  {
+    "file_id": "578187d6-1510-4c26-ac25-b1df3183f502",
+    "file_name": "b1467d5b-e034-4eb3-920f-fc6256ec3ce7.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2f5339c2-28cc-4541-9c2e-fe6b90b0f43c"
+  },
+  {
+    "file_id": "8f9abd46-2a02-4516-8847-7705c1f9fcfe",
+    "file_name": "4099033b-0007-44c7-ae8c-95e9b540e0b6.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6ab3ed24-a57f-4ec5-a56b-4d4f3e74fb3a"
+  },
+  {
+    "file_id": "1ee06261-6298-41fa-a253-145d457772e1",
+    "file_name": "809e643c-4d9a-49e9-b158-35104ae7187f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "66afeb0a-6e05-471a-833f-2d3514e3381b"
+  },
+  {
+    "file_id": "647bb579-5210-4c00-b6e9-ef275dcdf5a2",
+    "file_name": "44775d34-6995-4670-b6b9-df0a5de0d3fd.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "85658f94-c538-4a2f-bdfb-05cece1f74b7"
+  },
+  {
+    "file_id": "78151506-0004-45d9-8b9f-3d9b8c5550f4",
+    "file_name": "58734d11-1c9d-4edf-8420-6334f2e82a20.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "aef23345-4c91-4f41-b64d-1089ed0f37ba"
+  },
+  {
+    "file_id": "adbc143f-fca9-40f3-8bd4-9943997195c5",
+    "file_name": "0a972290-3ce1-47d2-b032-d39fd2851564.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "825b982b-fc11-4f2a-acbe-2ac058acb70d"
+  },
+  {
+    "file_id": "33567878-1c38-4db6-a079-65e20107d5e1",
+    "file_name": "ba9a239e-08e7-4554-87b0-beddfb00ecd9.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "47216c98-79ed-4ab6-9616-7d61982bde25"
+  },
+  {
+    "file_id": "fdd15293-db3d-4a02-8f76-52e6f7c0cd98",
+    "file_name": "1f3cabd7-c794-4083-a010-bc828e82608f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c304ef6e-e75b-4286-80e1-5e79de43616b"
+  },
+  {
+    "file_id": "5c82c597-eca2-4a4c-890c-c797c458438b",
+    "file_name": "385da11a-37d3-4b76-b6a5-4a623516aac4.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "09da4d07-3585-407c-9d9c-8176d23fd73d"
+  },
+  {
+    "file_id": "a2949ed1-4940-420d-aa1c-1e0625559f27",
+    "file_name": "97df7d70-eaee-41aa-955d-8ece8847ea7d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "65501f2d-ec3c-4375-82f6-217898d7a2d4"
+  },
+  {
+    "file_id": "f106e50c-e6f5-40dd-9c3c-8dc0dda3c0c9",
+    "file_name": "e69ecc9f-9578-4a7d-a2b6-2a1bfb31f836.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "044764fc-09da-4c8b-a0af-83caeca28cb8"
+  },
+  {
+    "file_id": "19c2cf7d-b0e6-45a8-aaae-ea679ee34f2e",
+    "file_name": "ec2fe02e-4141-42fc-8cda-3ca0497cc9dc.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c99a6a57-52ea-457d-8a17-8070e231555e"
+  },
+  {
+    "file_id": "dfe13b04-645b-488e-baf5-1f78fea3df8f",
+    "file_name": "92da2574-dc19-403e-b364-95a41a0bdeba.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "e12bb3c7-3304-4e86-8869-51e0b9b82d8d"
+  },
+  {
+    "file_id": "35c5abb3-28e8-48cc-83a9-2fffdd2d32b2",
+    "file_name": "83a9edff-550c-486e-8a71-cd23aa201bda.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "61c829d9-1f89-4503-8e38-1661e60e111e"
+  },
+  {
+    "file_id": "f8cd5f06-0f60-4739-827f-7a817caca7ed",
+    "file_name": "a2fdeca4-6ae3-47a3-bc41-9dd7567faddd.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "cc194ff8-eaef-4bd6-b894-5d3aa1218caf"
+  },
+  {
+    "file_id": "34eb7ee8-dc28-4a26-b69c-9cd856975762",
+    "file_name": "8711d19a-7b6d-42ef-90bd-72cbb254dcaa.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "cef47b1f-514a-497c-954c-350eddff75cf"
+  },
+  {
+    "file_id": "fe5a3d7d-58c2-4ccb-8235-198c6250a502",
+    "file_name": "8b17c95b-808c-4536-8538-428b73b07fda.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "7ea0d8b8-f8ee-4a23-a7f8-0f2e16f95ffd"
+  },
+  {
+    "file_id": "ccf77052-d077-4b15-a517-20801bb9f523",
+    "file_name": "5fa8a559-e1f3-4602-a4ca-974b41b0b50b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "4325ce69-0010-49f4-9408-bf7be270e243"
+  },
+  {
+    "file_id": "76f58c5f-b8fa-4386-99e6-002b0f1c885d",
+    "file_name": "2853dc01-4c51-404a-9639-f3138fb65051.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "92527368-54e9-4183-8e6c-36fb43b34d7e"
+  },
+  {
+    "file_id": "84a81bac-6f26-4787-b7a6-8abab21ef7eb",
+    "file_name": "b05e342c-7c99-4ce4-8f5c-19dc88bc516a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "4c6020a0-2f5b-4fd3-9a22-3c5c8894d9a9"
+  },
+  {
+    "file_id": "5834d2d7-4c93-4760-bf63-65a6dc17410e",
+    "file_name": "069364e3-6833-407a-b86b-46d055afc10a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8db65e04-e956-44ae-a15b-14e44235209b"
+  },
+  {
+    "file_id": "48d21174-70a4-45a9-93af-5675062f31d5",
+    "file_name": "bc91971d-1711-4230-a49c-b771da52e97f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "7b3f8fea-bd6a-4498-9510-7ebda14cd0f7"
+  },
+  {
+    "file_id": "f6c60113-8a55-48fc-85b5-46bf99db08f8",
+    "file_name": "10eecc1d-096b-4664-a001-713f19ce82f1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "18161b29-d2c6-4e12-b74a-76060bf2dddb"
+  },
+  {
+    "file_id": "f59de1b4-208e-46e3-9361-a8377c9581e5",
+    "file_name": "3fa7a7eb-706a-48f0-a14c-e2328845a82c.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "33918833-6ee9-49a8-875b-3d951092a51c"
+  },
+  {
+    "file_id": "cf9da75a-2cd7-4ac3-971c-48000803d0e7",
+    "file_name": "d847d087-8da7-438a-9073-fa247cda1981.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "442abd1f-1248-45aa-b2e9-4afd695e122a"
+  },
+  {
+    "file_id": "60d062b3-db5c-4d0a-bc1c-a8cc813be530",
+    "file_name": "fd1c37e3-e982-417b-8cce-44fef6b6c2da.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c4e6d818-901f-4149-8fe5-a2f0bd5bea2f"
+  },
+  {
+    "file_id": "ae6dbdbc-0a0e-4452-aacb-786cdf924e9d",
+    "file_name": "651b509d-eb29-4b49-b91e-ce08e33ac875.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "137d9e62-02ab-4f8c-b076-f628b1c2edc3"
+  },
+  {
+    "file_id": "a0911555-5095-463b-8d22-cb236576e6f6",
+    "file_name": "ddc040fb-0f77-4683-8d72-e38208361e4e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "13dd36d9-e61f-44a0-bcd3-3b2e07b50fef"
+  },
+  {
+    "file_id": "bb1978ce-e06c-44f5-9d5e-59d89217a313",
+    "file_name": "fe9e48c0-0a9e-47cb-983a-027e75c9591e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "9fdd2c0f-dcf3-432a-a55f-4d731aca0039"
+  },
+  {
+    "file_id": "99e977f9-b988-4434-937a-fbb5f3b2eba2",
+    "file_name": "f728660a-7291-4d92-b85a-a5077c6a4b86.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1b3ac8bc-9ce9-4fb5-8258-02fd0a795574"
+  },
+  {
+    "file_id": "aa7712ce-63fe-4a3c-ad0f-88467d0c55df",
+    "file_name": "e4563c32-14e3-4574-b11b-f6aa4039ced9.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "883de3ad-9a73-4fda-8a1d-e16ff9b0de31"
+  },
+  {
+    "file_id": "dfa0ff6f-bcc8-440f-b9a5-c8e24e0f8f4a",
+    "file_name": "7ca13770-549b-48a0-97aa-7af7cb709997.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "34c56261-2bda-4c6b-a783-9ce70eb72033"
+  },
+  {
+    "file_id": "e816de3b-fae9-4081-ba8e-a4b9d0c6e046",
+    "file_name": "ba632c2b-9b5a-434b-967a-863d3516fe24.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "e055a80a-dd0b-4662-9048-c16e45e53ee7"
+  },
+  {
+    "file_id": "1db84a0e-7ed1-423a-918e-23ac556360df",
+    "file_name": "45950878-b6ec-4fcd-b4d4-fb7f6cde5a63.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "d4b8612f-7b09-4dba-98dc-7ed85bbec59f"
+  },
+  {
+    "file_id": "fe39a690-1042-464b-a42b-6a68214f50d0",
+    "file_name": "ac8abf7f-05eb-40d8-b8a8-5a2e2febfcbd.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "d71ce638-5af8-48c5-aab8-9cab4677e255"
+  },
+  {
+    "file_id": "88097c6d-9276-41ab-adfa-eadb2f3b6fbc",
+    "file_name": "7d7a06a1-ecbd-4236-b85e-c59cf6bc2cf5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8a753925-8f0f-4159-8b53-11ff07ddbdc3"
+  },
+  {
+    "file_id": "8a3152f5-82ae-45fd-a47c-16faef15c86d",
+    "file_name": "e3c5a10a-81cf-459b-82f5-0448d8f1665d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1ada1e72-2dc9-4f4c-ba1e-31c3ce531970"
+  },
+  {
+    "file_id": "cc28a001-9a5a-4817-b067-57f27b869957",
+    "file_name": "cc279c31-96a1-45aa-82fd-e8a548086706.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "19327601-da8f-4680-9ba6-93b67f56bbcb"
+  },
+  {
+    "file_id": "0e606b57-4c63-46b5-a194-1a3faa2dd002",
+    "file_name": "53d57159-5b84-483c-ac1a-b08eeffc81dc.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "331e22a4-6f1a-412e-822e-64808ae98262"
+  },
+  {
+    "file_id": "09470372-94fe-42e0-99ec-b8a0e7f0f859",
+    "file_name": "12526a38-cd23-4a2c-be11-af4fd85d8b63.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c04936d2-81d2-4220-92a2-e2ab2c50caf9"
+  },
+  {
+    "file_id": "db3ace03-c798-4a80-bc60-a7974166c0b6",
+    "file_name": "25287142-120a-4117-9a31-56d63c3e2865.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0791bb2c-e992-4236-a9c0-f9574ee02f1b"
+  },
+  {
+    "file_id": "3d0bb41e-059a-4289-901d-706064efd290",
+    "file_name": "c876ca8c-cb96-4d78-a3a9-bffe491e4f21.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "44bdec54-c41d-4581-ae95-578ff047db0b"
+  },
+  {
+    "file_id": "52fa0762-2a6a-467f-8ab8-aaf136320f0d",
+    "file_name": "8ebceec7-53cb-4ff6-9ecd-bac533d47117.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "01221d78-53a0-4ff6-a4fc-39323c0a60f7"
+  },
+  {
+    "file_id": "48d59c1b-0086-4db3-bde1-c0d773a79039",
+    "file_name": "a63e0a4b-8737-4a19-8592-8a180c37adcc.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "4ceca24b-e5b0-492e-8de8-fbe74ad84fa0"
+  },
+  {
+    "file_id": "6e052689-3350-4431-a1d9-4092e904541c",
+    "file_name": "8fc6fb8e-a6e9-422b-be59-c6780a7a9b74.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "e7f64be5-1be2-47f0-bddd-dd482f32f91f"
+  },
+  {
+    "file_id": "d4071c30-e83b-4457-a689-5d3f540529d4",
+    "file_name": "7e4416dd-d962-4838-8b85-641270b6b10a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "9bb083b3-427f-4bad-8f90-a1f217c8dcae"
+  },
+  {
+    "file_id": "82c45d9c-18ec-4b4c-bdd6-c1b4b92e92b7",
+    "file_name": "83bc1608-615c-40f0-9ff2-071bcb5eeae5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1a3f351b-4ec4-4b9c-8ae5-a4a82d600b5b"
+  },
+  {
+    "file_id": "a6f17737-59a3-468b-b6f2-207ff3a0fe5b",
+    "file_name": "b2974e70-ca9b-4559-aa1d-cd342a529497.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "323395c4-0f06-44ab-a08e-4a8f34985633"
+  },
+  {
+    "file_id": "97f882ad-a47f-4094-9fb0-1caa312f287e",
+    "file_name": "0c7f0b93-3034-458e-ab0a-738234a3dd80.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5d485e45-0b0c-46a6-b2ae-1312b3dac49e"
+  },
+  {
+    "file_id": "9310161e-9fb6-46fe-acd4-76945012bdfd",
+    "file_name": "3c9a5028-549e-4675-9f3c-4cc9cbe5390c.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "8c1438cc-8f62-43e6-9d81-50497ebe9669"
+  },
+  {
+    "file_id": "96c2b1ed-b325-4f27-937a-9101d2366105",
+    "file_name": "9b8b8f68-d969-42d5-b0d1-67d44f8b5dc4.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "eae6a118-9306-405b-ad76-6a4613a043dc"
+  },
+  {
+    "file_id": "1f2028e1-2ac9-4094-8258-cfa74628a584",
+    "file_name": "c6be65eb-aa16-4fd6-8f49-01610b1b0810.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2c72f68f-ec64-4d82-ba27-786f5e385bb7"
+  },
+  {
+    "file_id": "5229dbbf-4505-4239-8285-8c6ab0c68e3e",
+    "file_name": "0761bdc2-e1d4-4744-b1d7-c556902457bb.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "edd827f3-2b89-4f28-bf81-49bcf5e9fa57"
+  },
+  {
+    "file_id": "7fdc3295-81f3-4cfe-9a71-ec28cf13ee8f",
+    "file_name": "34d1151a-2725-4259-a1d1-2b0027c65b45.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fdb65846-98d6-446d-a781-9a2647fce69a"
+  },
+  {
+    "file_id": "edcc2f92-ff40-46a5-af39-7031471bfdd7",
+    "file_name": "d805b3f4-779f-4d46-9523-6e87aea79fa0.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "531f599b-5aed-4f35-ad05-c23545513311"
+  },
+  {
+    "file_id": "8a3d6d97-cbdf-41ce-acc0-28248199cbab",
+    "file_name": "2d6e0234-f5e1-435d-87c3-cbe59f481994.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5265ffa6-745f-460a-9c9c-1dfe7908388f"
+  },
+  {
+    "file_id": "51bc3805-928f-4330-902f-c47ec1633681",
+    "file_name": "1d16e029-779b-4380-be73-398934423e99.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c892ec97-bcce-4ae1-a393-9161de705e5c"
+  },
+  {
+    "file_id": "239beca7-7156-47aa-8f06-aebf31c17621",
+    "file_name": "3a8026d4-4092-44d1-9ab9-55d6e47b3bfa.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "a86dc320-0eaa-4392-95a4-0c2ddab04c59"
+  },
+  {
+    "file_id": "e284f226-f8ee-4a87-8648-d63aaf3cb694",
+    "file_name": "9ae9cbfc-df8d-457f-ba41-89b695dea132.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "2fe2713f-53bc-44bd-b3e6-1a7ffdb0cef2"
+  },
+  {
+    "file_id": "416c16ea-e15a-474c-95f8-420a57c0e914",
+    "file_name": "a2dc42c7-07df-48a9-9c59-15ac4bcefc7f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "c71fc3a0-9371-4f51-b0f1-8fc16787c0e6"
+  },
+  {
+    "file_id": "d6b300b1-3e27-492e-90be-b6532a4fc2a9",
+    "file_name": "bdcd68dd-4a7b-423d-a688-a82371a211d5.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "af999444-aa89-481b-9589-0a02772e6df3"
+  },
+  {
+    "file_id": "2354013f-1b41-4e7b-8756-5697fa8757fd",
+    "file_name": "267d31a0-a45b-4404-88c4-fe6a0f11aa3a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "15aec77a-875d-4055-9792-caf067ee6942"
+  },
+  {
+    "file_id": "b536d7bd-ac15-4be6-9a01-5df563464879",
+    "file_name": "f87a03c9-e231-4a90-87b3-f234bceff50d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f0657fc8-4865-4d20-adb2-9999c587e329"
+  },
+  {
+    "file_id": "61fb3d31-24d9-45ad-a3ee-7959fdafcd26",
+    "file_name": "22200e14-44e6-4660-9289-62ad3db1df7b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f7832f8f-a3b1-49eb-b912-81a6778c812c"
+  },
+  {
+    "file_id": "4a6ef0d2-cb4a-4e18-bf9c-b2a0ed4261f8",
+    "file_name": "811ad730-2a21-49ca-832a-8ee67c09b51a.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "652196f8-ef2f-4a7e-951d-7f1ffda8db69"
+  },
+  {
+    "file_id": "bac6a749-6cee-453f-8b4a-da6838108540",
+    "file_name": "7c698459-3673-4c56-862a-7ff7f99914b9.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "57fb4655-6d0d-4e53-b166-b55b728d7c6f"
+  },
+  {
+    "file_id": "bf4c0a7c-9e9d-4b84-a8e6-35308b541958",
+    "file_name": "c295bf2b-7e70-40fb-8af7-87616394692b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "71291927-f5ce-4627-8969-daa55f87fcb0"
+  },
+  {
+    "file_id": "d592ec2a-d77c-4ec6-87c9-8a6642014a10",
+    "file_name": "fbae2522-a784-4273-8219-6d5cfb335ef7.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "b3a83a95-fa96-49a7-9865-01fb3e0d97e1"
+  },
+  {
+    "file_id": "3e79cd9e-ecd4-454c-b05e-b35d49cb962c",
+    "file_name": "c495edb5-8924-4cb0-813a-dfa9599da7f1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "bd8903b2-5da8-4c33-a6f7-bd61e7c59b22"
+  },
+  {
+    "file_id": "ec633686-3d2b-40d0-94ff-70b4796b28c6",
+    "file_name": "da8bde9d-189b-4ebd-8de0-ae3846270e1f.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "64199d9a-b57e-4c2f-a56f-bf084cd5f169"
+  },
+  {
+    "file_id": "418d89ca-5818-48b5-8aae-9346dd96af2d",
+    "file_name": "1c6e4a49-5f6a-4987-b79e-ebef96ba4cee.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6e510ad1-2814-4913-a4e6-18b5f51ada15"
+  },
+  {
+    "file_id": "46a9d30b-088c-4c0b-b161-07c4699272a1",
+    "file_name": "2ee0b31d-a045-4746-b815-f6c1acc387b9.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "28c062b3-fb45-4be3-9e90-e3766c589126"
+  },
+  {
+    "file_id": "d98c134e-2ac7-4d9e-b949-84ff7eb76f73",
+    "file_name": "497d5553-96c6-4879-9669-4c57ae2b9e18.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "0c3c4371-6df3-4300-8019-ea76091385ea"
+  },
+  {
+    "file_id": "a846ce2b-ba77-463a-88d9-75041e8024e0",
+    "file_name": "54498dee-7413-4b90-971a-2abd1d9aa5d2.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "ade3b507-205a-4397-b278-19b194ef081c"
+  },
+  {
+    "file_id": "c22b4466-8f64-4f58-b664-ff9300d4a05c",
+    "file_name": "7a54f0e2-846a-401d-85c3-e5117e1dd703.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "496a49d1-ad31-404e-b16c-45f2c79e9730"
+  },
+  {
+    "file_id": "f239c7a5-b587-4a6f-8c17-d30825ce88c5",
+    "file_name": "b9dee2b7-8edb-40fd-807f-c502f20b7c75.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "3be3d0d7-1fbd-49b5-8b69-64c5708f84f8"
+  },
+  {
+    "file_id": "75f59037-6d20-47f5-8cc2-3c02b20bafb3",
+    "file_name": "4b4203b9-f7c4-4013-9c0b-f84ad13e5fe2.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "3ad66ace-4deb-424e-83c2-06a950d85e62"
+  },
+  {
+    "file_id": "4b02e287-434f-4833-a317-817f1f066de8",
+    "file_name": "0a9f83f1-86f9-4153-b8cf-07e8bcb18efb.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6f4a218e-42fe-4be1-aa3f-8a7b1386350c"
+  },
+  {
+    "file_id": "dee38ede-3869-4ee0-b01a-ea823d8fe3ea",
+    "file_name": "c26ce529-e064-4389-9d64-36d9f6046971.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "134462d8-fde8-4094-a304-bdf0792db961"
+  },
+  {
+    "file_id": "0ce8b8c9-2829-4c5f-ae01-a1951a75cad2",
+    "file_name": "add60971-6d97-40d2-8464-642a8116f647.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "68b966d7-7168-40a7-8351-8f0623c02a74"
+  },
+  {
+    "file_id": "ec6a7813-382a-40f4-add7-b51329b43b45",
+    "file_name": "a20170ce-5dd8-47e4-bdba-741cf08a1144.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "4c52c114-6613-43b2-9f46-336811bc2972"
+  },
+  {
+    "file_id": "6abf9ba6-8e10-4bbe-9808-75681890f9c0",
+    "file_name": "bd7bbe8d-d5af-41c4-8328-59caced3a085.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "3936ff50-434b-410b-9017-76d9f7a6328e"
+  },
+  {
+    "file_id": "f5ef7ef2-63b9-400e-a15c-b912e23bfa47",
+    "file_name": "b2304483-c3d9-48be-98c1-d5d441531462.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "b5db34ff-75b1-4436-af51-274b1448782e"
+  },
+  {
+    "file_id": "b4af458a-892e-4b38-9bdc-f07ea7315b0d",
+    "file_name": "61be2d5c-b2e8-4a5e-b5bc-a0c5d6960b0d.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "00fffde3-90a7-4000-a46b-24bf8d06f870"
+  },
+  {
+    "file_id": "88e4e48c-b3f2-43a1-b25b-c9cc254fd0b6",
+    "file_name": "a3320ee3-e016-49c7-bbba-395240538ff7.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "1af985af-efd9-4651-b23c-3f0b8d449fa5"
+  },
+  {
+    "file_id": "94893645-c3b9-4cac-a27e-4c120742e18b",
+    "file_name": "f15f5612-a9b1-47f7-9296-707fb60f395e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "6bca3382-db3f-4fe6-93bb-3bd964e019bd"
+  },
+  {
+    "file_id": "51917ce0-b833-4bc8-8cad-2cf4cfebaf08",
+    "file_name": "51258abc-7e84-488f-bf90-0db3a84215f1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5629e360-9185-4d77-97da-eb107b73afc5"
+  },
+  {
+    "file_id": "a33b2f57-3fe2-4c9b-9635-0aef8665d044",
+    "file_name": "5d045be9-5fbf-4c81-8140-b45f59b9443b.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "480277b2-f143-4e3f-b0f8-50575bcc19b8"
+  },
+  {
+    "file_id": "5fb10463-88e9-476e-a35d-89ca16bcfd5d",
+    "file_name": "ed126dcd-a75a-4b55-b442-eb822279f8d4.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "fc703334-888b-49a2-a99e-daea63c64d91"
+  },
+  {
+    "file_id": "0dacffa4-34d3-4e1c-b189-c0dc465d28a8",
+    "file_name": "ef1924c4-8986-4235-b135-d3d0fbdbacf0.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "957d3c70-bbd0-47aa-b63d-912bfdfacb9f"
+  },
+  {
+    "file_id": "5ab0257d-b88b-43e2-8b71-77da8eab21b3",
+    "file_name": "3b6e86e6-ab2a-4a27-8558-d3e8ee5f75b6.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5bd031b4-0ec6-4b30-a20d-e76de61ca923"
+  },
+  {
+    "file_id": "06d4e72e-c4bb-45be-8a1b-c5c171f0df1d",
+    "file_name": "9fa77b4e-724d-4551-9418-3993bd28565e.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "f5f6dc2f-4141-4d3c-8f07-482ffc561d6f"
+  },
+  {
+    "file_id": "417ea894-5711-468e-a562-690118fc003c",
+    "file_name": "5e7107c9-8f25-4a74-8c60-47a0694bbfc1.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "b38ff99b-1fe5-4057-bf03-9b66ca9ffd0e"
+  },
+  {
+    "file_id": "8f1b4d8a-4845-4774-9fc2-0a459303bef8",
+    "file_name": "2c022016-756e-4cbf-9baa-dab196b6e715.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "7355e0bb-e434-4360-b60e-e75032da2c0c"
+  },
+  {
+    "file_id": "152d2082-59de-4e7b-9715-fc7166b24507",
+    "file_name": "24bac0c6-774a-43f8-b89c-f8f5e547606c.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "14e729ff-9236-46ed-86fb-72b6252318ba"
+  },
+  {
+    "file_id": "c57a8f6b-525d-40b1-867e-ad8bd4b4cb8d",
+    "file_name": "4e24770a-f6fd-4c3d-a16f-0f5aad69e001.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "5d5ea382-9d65-4dbb-afc4-26cd61f0be8c"
+  },
+  {
+    "file_id": "a0cd2ce2-8d8e-4d51-a8b3-14bd99e9fe5e",
+    "file_name": "856282a0-da53-4ffe-9f0b-b5d18ee49523.rna_seq.augmented_star_gene_counts.tsv",
+    "data_type": "Gene Expression Quantification",
+    "data_format": "TSV",
+    "submitter_id": "84777af0-5ee3-45f2-ab5b-49ba2887e8b7"
+  }
+]

@@ -1,0 +1,14 @@
+project: prad_transcriptomic_classifier
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  results: results
+  figures: figures
+  logs: logs
+
+tcga:
+  project_id: TCGA-PRAD
+  data_category: transcriptome profiling
+  data_type: gene expression quantification
+  workflow_type: STAR - Counts
