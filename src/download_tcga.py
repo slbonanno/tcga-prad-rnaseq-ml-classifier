@@ -27,8 +27,10 @@ PROJECT_ID = config["tcga"]["project_id"]
 # Output location for manifest
 RAW_DIR = Path(config["paths"]["data_raw"])
 RAW_DIR.mkdir(parents=True, exist_ok=True)
+MANIFEST_DIR = Path(config["paths"]["manifest"])
+MANIFEST_DIR.mkdir(parents=True, exist_ok=True)
 
-MANIFEST_PATH = RAW_DIR / "tcga_prad_manifest.json"
+MANIFEST_PATH = MANIFEST_DIR / "tcga_prad_manifest.json"
 
 # ============================================================
 # [2] DEFINE GDC API QUERY
@@ -81,7 +83,7 @@ filters = {
 params = {
     "filters": json.dumps(filters),
     "format": "JSON",
-    "size": "200"   # small batch for testing
+    "size": "5000"   # small batch for testing
 }
 
 # ============================================================
@@ -89,6 +91,7 @@ params = {
 # ============================================================
 # This hits the GDC REST API and returns metadata JSON
 # ============================================================
+import pprint
 
 print("Querying GDC API for TCGA-PRAD files...")
 
@@ -100,6 +103,8 @@ if response.status_code != 200:
 data = response.json()
 
 hits = data["data"]["hits"]
+
+pprint.pp(hits[0])
 
 print(f"Retrieved {len(hits)} files")
 

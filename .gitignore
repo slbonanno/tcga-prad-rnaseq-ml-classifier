@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+*.pyc
+data/metadata/df_ml1.csv

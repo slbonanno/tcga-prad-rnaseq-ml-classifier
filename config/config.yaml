@@ -1,11 +1,13 @@
 project: prad_transcriptomic_classifier
 
 paths:
+  manifest: data/metadata
   data_raw: data/raw
   data_processed: data/processed
   results: results
   figures: figures
   logs: logs
+  metadata: data/metadata
 
 tcga:
   project_id: TCGA-PRAD
